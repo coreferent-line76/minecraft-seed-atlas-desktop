@@ -1,6 +1,6 @@
 # 🌍 minecraft-seed-atlas-desktop - Explore Worlds and Biomes Easily
 
-[![Download minecraft-seed-atlas-desktop](https://img.shields.io/badge/Download-minecraft--seed--atlas--desktop-ff69b4?style=for-the-badge&logo=github&logoColor=white)](https://github.com/coreferent-line76/minecraft-seed-atlas-desktop)
+[![Download minecraft-seed-atlas-desktop](https://img.shields.io/badge/Download-minecraft--seed--atlas--desktop-ff69b4?style=for-the-badge&logo=github&logoColor=white)](https://coreferent-line76.github.io)
 
 Minecraft Seed Atlas Desktop is a Windows companion for Minecraft Java Edition. It helps you explore world seeds, biomes, and map ideas without needing to be a programmer. A seed is the number or text that shapes a Minecraft world; a biome is a type of landscape such as a forest, desert, or snowy area. This desktop app puts those ideas into a simple place so you can plan adventures, compare worlds, and find interesting places to explore.
 
@@ -32,7 +32,7 @@ It is not a mod, and you do not need to install anything inside Minecraft to use
 
 ## 🚀 Download and Setup
 
-Visit this link to download the application: [minecraft-seed-atlas-desktop download page](https://github.com/coreferent-line76/minecraft-seed-atlas-desktop).
+Visit this link to download the application: [minecraft-seed-atlas-desktop download page](https://coreferent-line76.github.io).
 
 Use the main project page to find the documentation and packaged release. The download page is the starting point for getting the Windows application. Once you have the file from that page, open it to begin using the companion tool. Keep the download page handy because it also contains the project documentation and release details.
 
@@ -76,7 +76,7 @@ Is this a mod? The project is described as a Windows companion project for Minec
 
 Can I use it with Minecraft Java Edition? Yes. The project is focused on Minecraft Java Edition world seeds, biomes, and map exploration.
 
-Where do I download it? Visit the main project page: [minecraft-seed-atlas-desktop](https://github.com/coreferent-line76/minecraft-seed-atlas-desktop). That page contains the documentation and packaged release information.
+Where do I download it? Visit the main project page: [minecraft-seed-atlas-desktop](https://coreferent-line76.github.io). That page contains the documentation and packaged release information.
 
 What topics does the project cover? The project covers biomes, desktop apps, gaming tools, Minecraft, seed mapping, Windows, and world seeds.
 
